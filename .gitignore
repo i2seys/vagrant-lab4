@@ -1,0 +1,10 @@
+.vagrant/
+*.vdi
+*.vmdk
+*.qcow2
+*.box
+*.log
+id_rsa
+id_rsa.pub
+.vagrant.d/
+shared/*.tmp
