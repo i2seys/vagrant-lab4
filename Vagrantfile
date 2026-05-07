@@ -10,8 +10,8 @@ Vagrant.configure("2") do |config| # Версия Vagrant конфигураци
     config.vm.define "vm#{i}" do |vm|
       vm.vm.hostname = "ubuntu-vm#{i}"
       
-      # Сеть: private_network для доступа с хоста
-      vm.vm.network "private_network", type: "dhcp"
+      # Сеть: private_network для доступа с хоста - ip захардкожены для простоты
+	  vm.vm.network "private_network", ip: "192.168.56.10#{i}"
 
       # Провижининг: копирование локального файла в гостевую ОС
       vm.vm.provision "file", source: "test.txt", destination: "/home/vagrant/test_provisioned.txt"
